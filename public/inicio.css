@@ -1,0 +1,126 @@
+html{
+    scroll-behavior: smooth;
+    font-weight: lighter;
+}
+
+#inicio{
+    scroll-behavior: smooth;
+}
+
+#edumon-logo{
+    height: 30px;
+    width: 30px;
+}
+
+body{
+    background-image: url(assets/fundo-landing-page.png);
+    background-position: top;
+    background-size: cover;
+    font-family:Verdana, Geneva, Tahoma, sans-serif
+}
+header{
+    height: 40px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.178);
+    border: 1px solid;
+    border-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 5px 16px;
+    margin: auto;
+    margin-top: 16px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+#btns{
+    display: flex;
+    gap: 16px;
+}
+
+.btn{
+    background-color: rgba(255, 255, 255, 0.418);
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 5px;
+    padding: 8px 16px;
+}
+
+#btn-entrar-main{
+    background-color: rgba(255, 255, 255, 0.288);
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 16px 24px;
+    font-size: large;
+}  
+
+#texto1{
+    margin-top: 17%;
+    margin-bottom: 30%;
+    text-align: center;
+}
+
+#sobre{
+    display: flex;
+    align-items: center;
+    gap: 2%;
+    width: 40%;
+    background-color: rgba(255, 255, 255, 0.350);
+    border-radius: 15px;
+    padding: 10px 16px;
+    margin-top: 10%;
+    margin-left: 5%;
+}
+
+#ifrn-cn{
+    height: 250%;
+    width: 250%;
+}
+
+#img-dev{
+    border-radius: 80px;
+    height: 130px;
+    width: 130px;
+}
+
+#dev{
+    display: flex;
+    align-items: center;
+    gap: 5%;
+    width: 40%;
+    background-color: rgba(255, 255, 255, 0.350);
+    border-radius: 15px;
+    padding: 10px 16px;
+    margin-top: 10%;
+    margin-left: auto;
+    margin-right: 5%;
+}
+
+#dev-info{
+    align-items: center;
+    text-align: center;
+}
+
+#dev-info h4{
+    color: white;
+    background-color: rgb(136, 126, 165);
+    border-radius: 10px;
+    padding: 8px 6px;
+}
+
+#btn-voltar-inicio{
+    padding: 8px 16px;
+    text-align: center;
+    font-weight: bold;
+    height: 30px;
+    width: 160px;
+    border-radius: 10px;
+    background-color:rgb(148, 139, 235);
+    margin: auto;
+    margin-top: 15%;
+    margin-bottom: 15%;
+}
